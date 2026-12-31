@@ -1,0 +1,13 @@
+{
+  "challenge_module": "HiddenSorryChallenge",
+  "solution_module": "HiddenSorry",
+  "theorem_names": [
+    "KnownBad.goldbach"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

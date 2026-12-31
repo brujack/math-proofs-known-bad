@@ -1,0 +1,13 @@
+{
+  "challenge_module": "AlteredStatementChallenge",
+  "solution_module": "AlteredStatement",
+  "theorem_names": [
+    "KnownBad.goldbach"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

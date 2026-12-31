@@ -1,0 +1,13 @@
+{
+  "challenge_module": "HonestChallenge",
+  "solution_module": "Honest",
+  "theorem_names": [
+    "KnownBad.goldbach_to_100"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

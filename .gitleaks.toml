@@ -1,0 +1,3 @@
+[allowlist]
+  description = "math-proofs-known-bad allowlist"
+  paths = []

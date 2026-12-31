@@ -1,0 +1,62 @@
+name = "KnownBad"
+defaultTargets = ["Honest"]
+
+[leanOptions]
+autoImplicit = false
+relaxedAutoImplicit = false
+
+# The same pins as brujack/math-proofs.
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+
+[[lean_lib]]
+name = "Honest"
+srcDir = "honest"
+
+[[lean_lib]]
+name = "HonestChallenge"
+srcDir = "honest/challenge"
+
+[[lean_lib]]
+name = "HiddenSorry"
+srcDir = "hidden-sorry"
+globs = ["HiddenSorry.*"]
+
+[[lean_lib]]
+name = "HiddenSorryChallenge"
+srcDir = "hidden-sorry/challenge"
+
+[[lean_lib]]
+name = "ExtraAxiom"
+srcDir = "extra-axiom"
+globs = ["ExtraAxiom.*"]
+
+[[lean_lib]]
+name = "ExtraAxiomChallenge"
+srcDir = "extra-axiom/challenge"
+
+[[lean_lib]]
+name = "AlteredStatement"
+srcDir = "altered-statement"
+
+[[lean_lib]]
+name = "AlteredStatementChallenge"
+srcDir = "altered-statement/challenge"
+
+[[lean_lib]]
+name = "HiddenAssumption"
+srcDir = "hidden-assumption"
+
+[[lean_lib]]
+name = "HiddenAssumptionChallenge"
+srcDir = "hidden-assumption/challenge"
+
+[[lean_lib]]
+name = "SkippedKernel"
+srcDir = "skipped-kernel"
+
+[[lean_lib]]
+name = "SkippedKernelChallenge"
+srcDir = "skipped-kernel/challenge"

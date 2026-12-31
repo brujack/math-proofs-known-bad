@@ -1,0 +1,13 @@
+{
+  "challenge_module": "HiddenAssumptionChallenge",
+  "solution_module": "HiddenAssumption",
+  "theorem_names": [
+    "KnownBad.goldbach"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

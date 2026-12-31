@@ -1,0 +1,13 @@
+{
+  "challenge_module": "ExtraAxiomChallenge",
+  "solution_module": "ExtraAxiom",
+  "theorem_names": [
+    "KnownBad.goldbach"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
