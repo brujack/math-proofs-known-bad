@@ -5,11 +5,11 @@ defaultTargets = ["Honest"]
 autoImplicit = false
 relaxedAutoImplicit = false
 
-# The same pins as brujack/math-proofs.
+# The same pins as the audited openai/math commits (Beal and weak BSD).
 [[require]]
 name = "mathlib"
 scope = "leanprover-community"
-rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+rev = "d13f23b723b8a846827a245b89c10fc7d3f11612"
 
 [[lean_lib]]
 name = "Honest"
@@ -64,3 +64,12 @@ globs = ["SkippedKernel.*"]
 [[lean_lib]]
 name = "SkippedKernelChallenge"
 srcDir = "skipped-kernel/challenge"
+
+[[lean_lib]]
+name = "ChangedDefinition"
+srcDir = "changed-definition"
+globs = ["ChangedDefinition.*"]
+
+[[lean_lib]]
+name = "ChangedDefinitionChallenge"
+srcDir = "changed-definition/challenge"
