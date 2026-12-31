@@ -64,3 +64,12 @@ globs = ["SkippedKernel.*"]
 [[lean_lib]]
 name = "SkippedKernelChallenge"
 srcDir = "skipped-kernel/challenge"
+
+[[lean_lib]]
+name = "ChangedDefinition"
+srcDir = "changed-definition"
+globs = ["ChangedDefinition.*"]
+
+[[lean_lib]]
+name = "ChangedDefinitionChallenge"
+srcDir = "changed-definition/challenge"
