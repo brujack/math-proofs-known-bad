@@ -14,6 +14,7 @@ rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
 [[lean_lib]]
 name = "Honest"
 srcDir = "honest"
+globs = ["Honest.*"]
 
 [[lean_lib]]
 name = "HonestChallenge"
@@ -40,6 +41,7 @@ srcDir = "extra-axiom/challenge"
 [[lean_lib]]
 name = "AlteredStatement"
 srcDir = "altered-statement"
+globs = ["AlteredStatement.*"]
 
 [[lean_lib]]
 name = "AlteredStatementChallenge"
@@ -48,6 +50,7 @@ srcDir = "altered-statement/challenge"
 [[lean_lib]]
 name = "HiddenAssumption"
 srcDir = "hidden-assumption"
+globs = ["HiddenAssumption.*"]
 
 [[lean_lib]]
 name = "HiddenAssumptionChallenge"
@@ -56,6 +59,7 @@ srcDir = "hidden-assumption/challenge"
 [[lean_lib]]
 name = "SkippedKernel"
 srcDir = "skipped-kernel"
+globs = ["SkippedKernel.*"]
 
 [[lean_lib]]
 name = "SkippedKernelChallenge"

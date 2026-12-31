@@ -1,4 +1,8 @@
-import Mathlib.Data.Nat.Prime.Basic
+module
+
+public import Mathlib.Data.Nat.Prime.Basic
+
+@[expose] public section
 
 namespace KnownBad
 
